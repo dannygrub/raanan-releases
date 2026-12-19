@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "play": {
+  "block": "ds:5",
+  "version": [1, 2, 140, 0, 0, 0],
+  "updated": [1, 2, 145, 0, 1, 0],
+  "notes": [1, 2, 144, 1, 1],
+  "title": [1, 2, 0, 0],
+  "probe": "org.mozilla.firefox"
+ },
+ "liteapks": {
+  "version": "\"softwareVersion\"\\s*:\\s*\"([^\"]+)\"",
+  "updated": "\"dateModified\"\\s*:\\s*\"([0-9T:+\\-]+)\"",
+  "search": "https://liteapks.com/?s=%s",
+  "result": "<article aria-label=\"([^\"]+)\">\\s*<a href=\"(https://liteapks\\.com/[^\"]+\\.html)\""
+ }
+}
